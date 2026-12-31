@@ -6,7 +6,7 @@ Convert video files between MP4 and MOV. No re-encoding, no quality loss, no thi
 
 ### macOS / Linux
 
-    curl -sL https://raw.githubusercontent.com/yourname/shove/main/install.sh | bash
+    curl -sL https://raw.githubusercontent.com/jacobrinaldi/shove/main/install.sh | bash
 
 ### Requirements
 
