@@ -44,4 +44,4 @@ Uses `ffmpeg -c copy` — a pure container remux. No re-encoding, so it's instan
 
 ## License
 
-MIT   
+MIT
