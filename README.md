@@ -38,8 +38,8 @@ Uses `ffmpeg -c copy` — a pure container remux. No re-encoding, so it's instan
 
 ## Limitations
 
-- Only handles video → MP4/MOV remuxing
-- Input must already use MP4-compatible codecs (H.264, HEVC, AAC, etc.)
+- Some file types won't work due to my bad code
+- Input must already use compatible codecs (H.264, HEVC, AAC, etc.)
 - Will fail on WebM, AVI, or other non-compatible inputs
 
 ## License
